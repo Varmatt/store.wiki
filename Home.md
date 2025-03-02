@@ -6,17 +6,17 @@
 
 
 ## filters
-1. sku
+1. sku  
    Example: `<api>?sku=XXXXXXXX`
-2. category
+2. category  
    Example: `<api>?category=groceries`
-3. tags
+3. tags  
    Example: `<api>?tags=beauty,mascara`
-4. price_from
+4. price_from  
    Example: `<api>?price_from=121`
-5. price_to
+5. price_to  
    Example: `<api>?price_to=1210`
-6. brand
+6. brand  
    Example: `<api>?brand=Essence`
 
 ## sorting
