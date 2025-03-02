@@ -1,7 +1,9 @@
 # api endpoint
 `/products`
 
---
+
+***
+
 
 ## filters
 1. sku
