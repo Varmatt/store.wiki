@@ -1,9 +1,9 @@
-#api endpoint
+# api endpoint
 `/products`
 
 --
 
-#filters
+## filters
 1. sku
    Example: `<api>?sku=XXXXXXXX`
 2. category
@@ -17,7 +17,7 @@
 6. brand
    Example: `<api>?brand=Essence`
 
-#sorting
+## sorting
 1. price_up
    Example: `<api>?sort_by=price_up`
 2. price_down
