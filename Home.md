@@ -20,15 +20,15 @@
    Example: `<api>?brand=Essence`
 
 ## sorting
-1. price_up
+1. price_up  
    Example: `<api>?sort_by=price_up`
-2. price_down
+2. price_down  
    Example: `<api>?sort_by=price_down`
-3. rating_up
+3. rating_up  
    Example: `<api>?sort_by=rating_up`
-4. rating_down
+4. rating_down  
    Example: `<api>?sort_by=rating_down`
-5. alphabet
+5. alphabet  
    Example: `<api>?sort_by=alphabet`
 
 
